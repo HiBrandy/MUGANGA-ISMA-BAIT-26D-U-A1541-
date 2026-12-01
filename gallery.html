@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | BASH Tech</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header>
+  <a class="logo" href="index.html">&gt;_<span>BASH</span></a>
+  <nav><a href="index.html">Dashboard</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html" class="active">Gallery</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<div class="page-title"><h1>Gallery</h1></div>
+
+<main>
+<p><a class="btn dark" href="index.html">&larr; Back to Dashboard</a></p>
+
+<section>
+  <h2>Our work (side scroll &rarr;)</h2>
+  <p>Swipe or drag the green bar to see more projects.</p>
+  <div class="scroller">
+    <div class="item"><div class="pic">Project 1</div><p>Pharmacy system</p></div>
+    <div class="item"><div class="pic">Project 2</div><p>Clinic app</p></div>
+    <div class="item"><div class="pic">Project 3</div><p>School website</p></div>
+    <div class="item"><div class="pic">Project 4</div><p>Office network</p></div>
+    <div class="item"><div class="pic">Project 5</div><p>Brand logo</p></div>
+    <div class="item"><div class="pic">Project 6</div><p>E-magazine</p></div>
+  </div>
+  <p class="hint">Tip: to show a real photo, put it in the <code>images</code> folder and use <code>&lt;img src="images/photo.jpg" alt="..."&gt;</code>.</p>
+</section>
+
+<section>
+  <h2>Upload an image</h2>
+  <form action="thanks.html" method="get">
+    <label for="who">Your name</label>
+    <input type="text" id="who" name="who" required placeholder="e.g. Brandon">
+    <label for="pic">Choose an image</label>
+    <input type="file" id="pic" name="pic" accept="image/*" required>
+    <p class="hint">Only image files (png, jpg, gif) can be picked.</p>
+    <label for="cap">Caption</label>
+    <textarea id="cap" name="cap" rows="3" placeholder="Describe your image"></textarea>
+    <br>
+    <input type="submit" value="Upload">
+    <input type="reset" value="Clear">
+  </form>
+</section>
+
+<p class="top-link"><a href="#top">&uarr; Back to top</a></p>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div><h4>BASH Tech</h4><p>Building simple tech for real people.</p></div>
+    <div><h4>Pages</h4><a href="index.html">Dashboard</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+    <div><h4>Contact</h4><p>Kampala, Uganda</p><a href="mailto:hello@bashtech.example">hello@bashtech.example</a><a href="tel:+256700000000">+256 700 000 000</a></div>
+  </div>
+  <p MUGANGA-ISMA-BAIT-26D-U-A1541</p>
+</footer>
+</body>
+</html>

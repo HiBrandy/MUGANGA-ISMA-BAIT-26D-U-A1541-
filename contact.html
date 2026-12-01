@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | BASH Tech</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header>
+  <a class="logo" href="index.html">&gt;_<span>BASH</span></a>
+  <nav><a href="index.html">Dashboard</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html" class="active">Contact</a></nav>
+</header>
+
+<div class="page-title"><h1>Contact Us</h1></div>
+
+<main>
+<p><a class="btn dark" href="index.html">&larr; Back to Dashboard</a></p>
+
+<section>
+  <h2>Send us a message</h2>
+  <form action="thanks.html" method="get">
+    <fieldset>
+      <legend>About you</legend>
+      <label for="n">Full name</label>
+      <input type="text" id="n" name="name" required>
+      <label for="e">Email</label>
+      <input type="email" id="e" name="email" required placeholder="you@example.com">
+      <label for="p">Password (to track your order)</label>
+      <input type="password" id="p" name="password" minlength="6">
+      <label for="d">Preferred date</label>
+      <input type="date" id="d" name="date">
+      <label for="a">Age</label>
+      <input type="number" id="a" name="age" min="10" max="99">
+    </fieldset>
+
+    <fieldset>
+      <legend>Your order</legend>
+      <label for="s">Service (dropdown)</label>
+      <select id="s" name="service">
+        <option value="">-- choose --</option>
+        <option>Website</option><option>Android app</option><option>Network</option><option>Logo</option>
+      </select>
+      <p><strong>Are you a student? (radio buttons)</strong></p>
+      <input type="radio" id="y" name="student" value="yes" checked><label class="inline" for="y">Yes</label>
+      <input type="radio" id="no" name="student" value="no"><label class="inline" for="no">No</label>
+      <p><strong>Extras (checkboxes)</strong></p>
+      <input type="checkbox" id="c1" name="extra" value="hosting"><label class="inline" for="c1">Hosting</label>
+      <input type="checkbox" id="c2" name="extra" value="support"><label class="inline" for="c2">Support</label>
+      <input type="checkbox" id="c3" name="extra" value="training"><label class="inline" for="c3">Training</label>
+      <label for="b">Budget (slider)</label>
+      <input type="range" id="b" name="budget" min="100000" max="2000000" step="50000" value="500000">
+      <p class="hint">Slide left for a small budget, right for a big one.</p>
+    </fieldset>
+
+    <label for="m">Message</label>
+    <textarea id="m" name="message" rows="5" required></textarea>
+    <br>
+    <input type="submit" value="Send">
+    <input type="reset" value="Reset form">
+    <button type="button" disabled>Disabled button</button>
+  </form>
+</section>
+
+<section>
+  <h2>Find us</h2>
+  <ul>
+    <li>Email: <a href="mailto:hello@bashtech.example">hello@bashtech.example</a></li>
+    <li>Phone: <a href="tel:+256700000000">+256 700 000 000</a></li>
+    <li>Map: <a href="https://www.google.com/maps/search/Kampala" target="_blank" rel="noopener">Open Kampala on Google Maps</a></li>
+  </ul>
+</section>
+
+<p class="top-link"><a href="#top">&uarr; Back to top</a></p>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div><h4>BASH Tech</h4><p>Building simple tech for real people.</p></div>
+    <div><h4>Pages</h4><a href="index.html">Dashboard</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+    <div><h4>Contact</h4><p>Kampala, Uganda</p><a href="mailto:hello@bashtech.example">hello@bashtech.example</a><a href="tel:+256700000000">+256 700 000 000</a></div>
+  </div>
+  <p MUGANGA-ISMA-BAIT-26D-U-A1541</p>
+</footer>
+</body>
+</html>
